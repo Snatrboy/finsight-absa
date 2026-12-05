@@ -1,4 +1,24 @@
-.streamlit/secrets.toml
-__pycache__/
+# Python virtual environments
 .venv/
+.venv311/
+venv/
+venv*/
+.venv*/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables & secrets
 .env
+.env.*
+.streamlit/secrets.toml
+
+# Model weights
+*.pt
+*.pth
+*.joblib
+FinSight_models/
+
+# OS files
+.DS_Stores

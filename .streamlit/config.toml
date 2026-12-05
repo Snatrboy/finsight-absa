@@ -1,4 +1,15 @@
-[server]
-maxUploadSize = 5
-[theme]
-primaryColor = "#0D9488"
+[theme.light]
+base = "light"
+primaryColor = "#2B2E33"
+backgroundColor = "#F6F5F2"
+secondaryBackgroundColor = "#ECEAE5"
+textColor = "#1D2023"
+borderColor = "#DAD7D0"
+
+[theme.dark]
+base = "dark"
+primaryColor = "#6F6A62"
+backgroundColor = "#151617"
+secondaryBackgroundColor = "#1E2022"
+textColor = "#ECEAE4"
+borderColor = "#34373A"
